@@ -1,0 +1,103 @@
+/* =========================================
+   Estilo Retro: Página de Resultados
+   ========================================= */
+
+body {
+    background-color: #f5f2eb; /* Fondo color crema */
+    font-family: 'MS Sans Serif', Tahoma, Geneva, sans-serif;
+    color: #222;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    margin: 0;
+}
+
+/* El cuadro principal estilo ventana de sistema */
+.retro-window {
+    background-color: #eae6db; 
+    padding: 30px;
+    width: 420px; 
+    
+    /* Bordes Win98 levantados */
+    border-top: 2px solid #ffffff;
+    border-left: 2px solid #ffffff;
+    border-right: 2px solid #848484;
+    border-bottom: 2px solid #848484;
+    box-shadow: 4px 4px 0px rgba(0, 0, 0, 0.15);
+    position: relative;
+}
+
+/* Franja de Polaroid en el tope */
+.retro-window::before {
+    content: "";
+    display: block;
+    height: 10px;
+    width: 100%;
+    margin-bottom: 25px; 
+    background: linear-gradient(to right, 
+        #e23d38 0%, #e23d38 20%, 
+        #f19630 20%, #f19630 40%, 
+        #f5d341 40%, #f5d341 60%, 
+        #4ea957 60%, #4ea957 80%, 
+        #2e64a9 80%, #2e64a9 100%);
+    border: 1px solid #222;
+    box-sizing: border-box;
+}
+
+h2 {
+    margin-top: 0;
+    margin-bottom: 25px;
+    font-size: 1.5em;
+    border-bottom: 2px solid #848484;
+    padding-bottom: 8px;
+    text-align: center;
+}
+
+/* Formato para los datos impresos */
+.datos-usuario p {
+    margin: 8px 0;
+    font-size: 1em;
+}
+
+/* Las etiquetas en negrita con un gris ligeramente más oscuro */
+.datos-usuario strong {
+    color: #444;
+    display: inline-block;
+    width: 90px; /* Alinea los textos de la derecha */
+}
+
+/* Lista de herramientas con efecto de caja hundida */
+.lista-herramientas {
+    background-color: #ffffff;
+    margin-top: 5px;
+    padding: 10px 10px 10px 35px;
+    list-style-type: square; /* Viñetas cuadradas retro */
+    
+    /* Bordes Win98 hundidos (inset) */
+    border-top: 2px solid #848484;
+    border-left: 2px solid #848484;
+    border-right: 2px solid #ffffff;
+    border-bottom: 2px solid #ffffff;
+}
+
+.lista-herramientas li {
+    margin-bottom: 4px;
+    font-size: 0.95em;
+}
+
+/* Mensaje de conexión de base de datos simulando un bloque de estado */
+.db-status {
+    margin-top: 25px;
+    background-color: #dfdfdf;
+    padding: 10px;
+    text-align: center;
+    font-weight: bold;
+    font-size: 0.95em;
+    
+    /* Bordes Win98 hundidos para que parezca una barra de estado */
+    border-top: 2px solid #848484;
+    border-left: 2px solid #848484;
+    border-right: 2px solid #ffffff;
+    border-bottom: 2px solid #ffffff;
+}

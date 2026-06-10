@@ -1,0 +1,182 @@
+/*
+   Estilo Retro: Win 98 + Polaroid Cremoso + Mejoras Solicitadas
+   - Más "aire" a la palabra "Registro"
+   - Mayor separación del cuadro de formularios
+   - Checkboxes personalizados de otro color
+*/
+
+body {
+    background-color: #f5f2eb; /* Fondo color crema general de Polaroid */
+    font-family: 'MS Sans Serif', Tahoma, Geneva, sans-serif; /* Tipografía clásica 90s */
+    color: #222;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    margin: 0;
+}
+
+form {
+    background-color: #eae6db; /* Crema un poco más oscuro para la "ventana" */
+    padding: 30px; /* Un poco más de padding interno para respirar */
+    width: 380px; /* Un poco más ancho */
+    
+    /* Efecto de borde 3D levantado estilo Windows 98 */
+    border-top: 2px solid #ffffff;
+    border-left: 2px solid #ffffff;
+    border-right: 2px solid #848484;
+    border-bottom: 2px solid #848484;
+    box-shadow: 4px 4px 0px rgba(0, 0, 0, 0.15); /* Sombra dura retro */
+    position: relative;
+}
+
+/* Franja de colores clásica de Polaroid en el tope */
+form::before {
+    content: "";
+    display: block;
+    height: 10px; /* Un poco más alta */
+    width: 100%;
+    /* 
+       SOLICITUD: Más separación del cuadro de forms. 
+       Aumentamos el margen inferior de la barra.
+    */
+    margin-bottom: 50px; 
+    
+    /* Los 5 colores de Polaroid: Rojo, Naranja, Amarillo, Verde, Azul */
+    background: linear-gradient(to right, 
+        #e23d38 0%, #e23d38 20%, 
+        #f19630 20%, #f19630 40%, 
+        #f5d341 40%, #f5d341 60%, 
+        #4ea957 60%, #4ea957 80%, 
+        #2e64a9 80%, #2e64a9 100%);
+    border: 1px solid #222;
+    box-sizing: border-box;
+}
+
+h2 {
+    /* 
+       SOLICITUD: Darle más aire a la palabra registro,
+       y separarla del cuadro de forms.
+       Añadimos márgenes y padding.
+    */
+    margin-top: 20px; /* Más espacio arriba */
+    margin-bottom: 30px; /* Más espacio abajo (separación del form) */
+    font-size: 1.6em; /* Un poco más grande para presencia */
+    border-bottom: 2px solid #848484; /* Subrayado más grueso */
+    padding-bottom: 8px; /* Espacio bajo la palabra antes del subrayado */
+    text-align: left;
+}
+
+h3 {
+    font-size: 1.2em;
+    margin-top: 25px;
+    margin-bottom: 12px;
+}
+
+label {
+    display: block; /* Para que cada etiqueta esté en su propia línea */
+    margin-top: 12px;
+    font-size: 0.95em;
+}
+
+/* Inputs con efecto hundido (inset) típico de Win98 */
+input[type="text"], 
+input[type="password"], 
+select {
+    width: 100%;
+    padding: 6px;
+    margin-top: 5px;
+    background-color: #ffffff;
+    
+    /* Bordes invertidos para el efecto hundido */
+    border-top: 2px solid #848484;
+    border-left: 2px solid #848484;
+    border-right: 2px solid #ffffff;
+    border-bottom: 2px solid #ffffff;
+    
+    font-family: 'MS Sans Serif', Tahoma, Geneva, sans-serif;
+    box-sizing: border-box;
+    outline: none;
+}
+
+/* 
+   SOLICITUD: Los checks ponerlos de otro color.
+   Para esto, usamos appearance: none y creamos un estilo personalizado.
+*/
+input[type="checkbox"] {
+    appearance: none; /* Quitamos el estilo predeterminado */
+    width: 18px;
+    height: 18px;
+    background-color: #ffffff;
+    
+    /* Mismo efecto hundido (inset) que los inputs de texto */
+    border-top: 2px solid #848484;
+    border-left: 2px solid #848484;
+    border-right: 2px solid #ffffff;
+    border-bottom: 2px solid #ffffff;
+    
+    position: relative;
+    cursor: pointer;
+    display: inline-block;
+    vertical-align: middle;
+    margin-right: 12px;
+}
+
+/* Estilo para el checkbox cuando está marcado (checked) */
+input[type="checkbox"]:checked {
+    /* Mismo color de borde que los otros inputs, pero el fondo es diferente */
+    border-color: #ffffff #ffffff #848484 #848484; /* Borde levantado al marcar */
+}
+
+/* El checkmark en sí, de otro color (un naranja Polaroid) */
+input[type="checkbox"]:checked::after {
+    content: '';
+    display: block;
+    position: absolute;
+    top: 2px;
+    left: 5px;
+    width: 6px;
+    height: 11px;
+    
+    /* Creamos un checkmark con un borde parcial y rotación */
+    border-bottom: 3px solid #f19630; /* Naranja Polaroid */
+    border-right: 3px solid #f19630; /* Naranja Polaroid */
+    transform: rotate(45deg);
+}
+
+/* Ajuste para que el label esté en línea con el checkbox */
+input[type="checkbox"] + label {
+    display: inline;
+    margin-top: 0;
+    vertical-align: middle;
+}
+
+/* Botón de Enviar con efecto levantado (outset) */
+input[type="submit"] {
+    background-color: #dfdfdf;
+    padding: 8px 25px;
+    font-weight: bold;
+    font-size: 1em;
+    cursor: pointer;
+    
+    /* Bordes Win98 levantados */
+    border-top: 2px solid #ffffff;
+    border-left: 2px solid #ffffff;
+    border-right: 2px solid #848484;
+    border-bottom: 2px solid #848484;
+    
+    font-family: 'MS Sans Serif', Tahoma, Geneva, sans-serif;
+    margin-top: 25px;
+    width: 100%;
+    color: #000;
+}
+
+/* Efecto visual cuando el usuario hace clic en el botón */
+input[type="submit"]:active {
+    /* Se invierten los bordes al presionar */
+    border-top: 2px solid #848484;
+    border-left: 2px solid #848484;
+    border-right: 2px solid #ffffff;
+    border-bottom: 2px solid #ffffff;
+    background-color: #d0d0d0;
+}

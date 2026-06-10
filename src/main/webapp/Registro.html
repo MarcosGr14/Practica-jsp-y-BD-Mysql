@@ -1,65 +1,67 @@
 <!DOCTYPE html>
-<html>
+<html lang="es">
 <head>
-<meta charset="UTF-8">
-<title>Insert title here</title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="css/styles.css">
+    <title>Formulario de Registro</title>
 </head>
 <body>
-<h2>Registro</h2>
-<form action="Resultados.jsp" method="Post">
+    <h2>Registro</h2>
+    <form action="Resultados.jsp" method="POST">
 
-<label for= "nomb">Insertar Nombre</label>
-<input type="text" id="nomb" name="user"><br>
-<br>
-<label for="dic">Coloque su direccion</label>
-<input type="text" id="dic" name="dicId">
-<br><br>
-<label for="pass">Contraseña</label>
-<input type="password" id="pass" name="password">
-<br><br>
-<label>Provincia:</label>
-	<select name="Provincia">
-	<option>Panama</option>
-	<option>Colon</option>
-	<option>Cocle</option>
-	<option>Veraguas</option>
-	<option>Bocas del toro</option>
-	<option>Darien</option>
-	<option>Panama Oeste</option>
-	<option>Herrera</option>
-	<option>Los Santos</option>
-	</select>
-<br>
+        <label for="nomb">Insertar Nombre</label>
+        <input type="text" id="nomb" name="user" required><br><br>
 
-<h3>Herramientas que maneja</h3>
+        <label for="dic">Coloque su dirección</label>
+        <input type="text" id="dic" name="dicId" required><br><br>
 
-<label for="MsWord">Ms Word</label>
-<input type="checkbox" id="Herramientas" name="Herramientas" value="Ms Word">
-<br>
-<label for="MsExcel">Ms Excel</label>
-<input type="checkbox" id="MsExcel" name="Herramientas" value="Ms Excel">
-<br>
-<label for="MsPowerPoint">Ms PowerPoint</label>
-<input type="checkbox" id="MsPowerPoint" name="Herramientas" value="Ms PowerPoint">
-<br>
-<label for="Photoshop">Photoshop</label>
-<input type="checkbox" id="Photoshop" name="Herramientas" value="Photoshop">
-<br>
-<label for="MsMovieMaker">Ms Movie Maker</label>
-<input type="checkbox" id="MsMovieMaker" name="Herramientas" value="Ms Movie Maker">
-<br>
-<label for="InkScape">InkScape</label>
-<input type="checkbox" id="InkScape" name="Herramientas" value="InkScape">
-<br>
-<label for="Blender">Blender</label>
-<input type="checkbox" id="Blender" name="Herramientas" value="Blender">
-<br>
-<label for="WireShark">WireShark</label>
-<input type="checkbox" id="WireShark" name="Herramientas" value="Wire Shark">
+        <label for="pass">Contraseña</label>
+        <input type="password" id="pass" name="password" required><br><br>
 
-<br><br>
-<input type="submit" value="Enviar">
+        <label for="provincia">Provincia:</label>
+        <select id="provincia" name="Provincia">
+            <option value="Panama">Panamá</option>
+            <option value="Bocas del toro">Bocas del Toro</option>
+            <option value ="Chiriqui">Chiriqui</option>
+            <option value="Cocle">Coclé</option>
+            <option value="Colon">Colón</option>
+            <option value="Darien">Darién</option>
+            <option value="Herrera">Herrera</option>
+            <option value="Los Santos">Los Santos</option>
+            <option value="Panama Oeste">Panamá Oeste</option>
+            <option value="Veraguas">Veraguas</option>
+           
+        </select><br><br>
 
-</form>
+        <h3>Herramientas que maneja</h3>
+
+        <label for="MsWord">Ms Word</label>
+        <input type="checkbox" id="MsWord" name="Herramientas" value="Ms Word"><br>
+        
+        <label for="MsExcel">Ms Excel</label>
+        <input type="checkbox" id="MsExcel" name="Herramientas" value="Ms Excel"><br>
+        
+        <label for="MsPowerPoint">Ms PowerPoint</label>
+        <input type="checkbox" id="MsPowerPoint" name="Herramientas" value="Ms PowerPoint"><br>
+        
+        <label for="Photoshop">Photoshop</label>
+        <input type="checkbox" id="Photoshop" name="Herramientas" value="Photoshop"><br>
+        
+        <label for="MsMovieMaker">Ms Movie Maker</label>
+        <input type="checkbox" id="MsMovieMaker" name="Herramientas" value="Ms Movie Maker"><br>
+        
+        <label for="InkScape">InkScape</label>
+        <input type="checkbox" id="InkScape" name="Herramientas" value="InkScape"><br>
+        
+        <label for="Blender">Blender</label>
+        <input type="checkbox" id="Blender" name="Herramientas" value="Blender"><br>
+        
+        <label for="WireShark">WireShark</label>
+        <input type="checkbox" id="WireShark" name="Herramientas" value="Wire Shark"><br><br>
+
+        <input type="submit" value="Enviar">
+
+    </form>
 </body>
 </html>
